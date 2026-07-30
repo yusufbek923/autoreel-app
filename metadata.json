@@ -1,0 +1,6 @@
+{
+  "name": "AutoReel AI - Autonomous Short Video Generator",
+  "description": "Autonomous AI Studio for generating YouTube Shorts, TikToks, and Instagram Reels with Gemini script generation, TTS voiceover, Pexels stock video fetching, multi-track timeline, and video montage renderer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
